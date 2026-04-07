@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema",
+  "definitions": {
+    "TcHmi.Controls.ParisonFramework.ParisonFrameworkControl": {
+      "type": "object",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkControlType": "ParisonFrameworkControl",
+      "frameworkControlNamespace": "TcHmi.Controls.ParisonFramework"
+    },
+
+    "DieGeometryMode": {
+      "type": "string",
+      "enum": ["PinMove", "DieMove"]
+    },
+
+    "ParisonThickness": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 50,
+      "default": 1.0
+    },
+
+    "ParisonRadius": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 200,
+      "default": 5.0
+    },
+
+    "PercentageArray": {
+      "type": "string",
+      "description": "Comma-separated % list (example: \"30,20,50\"). Will normalize to 100 automatically."
+    },
+
+    "BooleanValue": {
+      "type": "boolean",
+      "default": false
+    },
+
+    "ParisonLengthFactor" :{
+      "type" : "number" ,
+      "description": "Parison lenght factor"
+    },
+    
+    "PresetPerspective": {
+      "type": "string",
+      "enum": ["Side", "Top"]
+
+    },
+    "HorizontalSlicerLength": {
+     "type":"number",
+     "description": "height at which the slicer will clip off the plane"
+    }
+  }
+}
